@@ -1,0 +1,1 @@
+This code is copied from https://github.com/Yppilf/MockSpectra and might not be the latest version

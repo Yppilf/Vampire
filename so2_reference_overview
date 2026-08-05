@@ -1,0 +1,480 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) 2023.01   2) StdEnv
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: numpy in /home1/s4950836/.local/lib/python3.13/site-packages (from -r requirements.txt (line 1)) (2.2.5)
+Requirement already satisfied: scipy in /home1/s4950836/.local/lib/python3.13/site-packages (from -r requirements.txt (line 2)) (1.15.3)
+Requirement already satisfied: pandas in /home1/s4950836/.local/lib/python3.13/site-packages (from -r requirements.txt (line 3)) (2.2.3)
+Requirement already satisfied: matplotlib in /home1/s4950836/.local/lib/python3.13/site-packages (from -r requirements.txt (line 4)) (3.10.3)
+Requirement already satisfied: tqdm in /home1/s4950836/.local/lib/python3.13/site-packages (from -r requirements.txt (line 5)) (4.67.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in /home1/s4950836/.local/lib/python3.13/site-packages (from pandas->-r requirements.txt (line 3)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /home1/s4950836/.local/lib/python3.13/site-packages (from pandas->-r requirements.txt (line 3)) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /home1/s4950836/.local/lib/python3.13/site-packages (from pandas->-r requirements.txt (line 3)) (2025.2)
+Requirement already satisfied: contourpy>=1.0.1 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (1.3.2)
+Requirement already satisfied: cycler>=0.10 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (4.58.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (1.4.8)
+Requirement already satisfied: packaging>=20.0 in /cvmfs/hpc.rug.nl/versions/2023.01/rocky8/x86_64/amd/zen3/software/Python/3.13.1-GCCcore-14.2.0/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (24.2)
+Requirement already satisfied: pillow>=8 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (11.2.1)
+Requirement already satisfied: pyparsing>=2.3.1 in /home1/s4950836/.local/lib/python3.13/site-packages (from matplotlib->-r requirements.txt (line 4)) (3.2.3)
+Requirement already satisfied: six>=1.5 in /home1/s4950836/.local/lib/python3.13/site-packages (from python-dateutil>=2.8.2->pandas->-r requirements.txt (line 3)) (1.17.0)
+
+[notice] A new release of pip is available: 24.3.1 -> 25.3
+[notice] To update, run: pip install --upgrade pip
+Inspecting .npz files in: /scratch/s4950836/so2_reference
+(1e+10, 50) slab_0.npz
+(3e+10, 50) slab_1.npz
+(1e+15, 50) slab_10.npz
+(3e+12, 300) slab_100.npz
+(1e+13, 300) slab_101.npz
+(3e+13, 300) slab_102.npz
+(1e+14, 300) slab_103.npz
+(3e+14, 300) slab_104.npz
+(1e+15, 300) slab_105.npz
+(3e+15, 300) slab_106.npz
+(1e+16, 300) slab_107.npz
+(3e+16, 300) slab_108.npz
+(1e+17, 300) slab_109.npz
+(3e+15, 50) slab_11.npz
+(3e+17, 300) slab_110.npz
+(1e+18, 300) slab_111.npz
+(3e+18, 300) slab_112.npz
+(1e+19, 300) slab_113.npz
+(1e+10, 350) slab_114.npz
+(3e+10, 350) slab_115.npz
+(1e+11, 350) slab_116.npz
+(3e+11, 350) slab_117.npz
+(1e+12, 350) slab_118.npz
+(3e+12, 350) slab_119.npz
+(1e+16, 50) slab_12.npz
+(1e+13, 350) slab_120.npz
+(3e+13, 350) slab_121.npz
+(1e+14, 350) slab_122.npz
+(3e+14, 350) slab_123.npz
+(1e+15, 350) slab_124.npz
+(3e+15, 350) slab_125.npz
+(1e+16, 350) slab_126.npz
+(3e+16, 350) slab_127.npz
+(1e+17, 350) slab_128.npz
+(3e+17, 350) slab_129.npz
+(3e+16, 50) slab_13.npz
+(1e+18, 350) slab_130.npz
+(3e+18, 350) slab_131.npz
+(1e+19, 350) slab_132.npz
+(1e+10, 400) slab_133.npz
+(3e+10, 400) slab_134.npz
+(1e+11, 400) slab_135.npz
+(3e+11, 400) slab_136.npz
+(1e+12, 400) slab_137.npz
+(3e+12, 400) slab_138.npz
+(1e+13, 400) slab_139.npz
+(1e+17, 50) slab_14.npz
+(3e+13, 400) slab_140.npz
+(1e+14, 400) slab_141.npz
+(3e+14, 400) slab_142.npz
+(1e+15, 400) slab_143.npz
+(3e+15, 400) slab_144.npz
+(1e+16, 400) slab_145.npz
+(3e+16, 400) slab_146.npz
+(1e+17, 400) slab_147.npz
+(3e+17, 400) slab_148.npz
+(1e+18, 400) slab_149.npz
+(3e+17, 50) slab_15.npz
+(3e+18, 400) slab_150.npz
+(1e+19, 400) slab_151.npz
+(1e+10, 450) slab_152.npz
+(3e+10, 450) slab_153.npz
+(1e+11, 450) slab_154.npz
+(3e+11, 450) slab_155.npz
+(1e+12, 450) slab_156.npz
+(3e+12, 450) slab_157.npz
+(1e+13, 450) slab_158.npz
+(3e+13, 450) slab_159.npz
+(1e+18, 50) slab_16.npz
+(1e+14, 450) slab_160.npz
+(3e+14, 450) slab_161.npz
+(1e+15, 450) slab_162.npz
+(3e+15, 450) slab_163.npz
+(1e+16, 450) slab_164.npz
+(3e+16, 450) slab_165.npz
+(1e+17, 450) slab_166.npz
+(3e+17, 450) slab_167.npz
+(1e+18, 450) slab_168.npz
+(3e+18, 450) slab_169.npz
+(3e+18, 50) slab_17.npz
+(1e+19, 450) slab_170.npz
+(1e+10, 500) slab_171.npz
+(3e+10, 500) slab_172.npz
+(1e+11, 500) slab_173.npz
+(3e+11, 500) slab_174.npz
+(1e+12, 500) slab_175.npz
+(3e+12, 500) slab_176.npz
+(1e+13, 500) slab_177.npz
+(3e+13, 500) slab_178.npz
+(1e+14, 500) slab_179.npz
+(1e+19, 50) slab_18.npz
+(3e+14, 500) slab_180.npz
+(1e+15, 500) slab_181.npz
+(3e+15, 500) slab_182.npz
+(1e+16, 500) slab_183.npz
+(3e+16, 500) slab_184.npz
+(1e+17, 500) slab_185.npz
+(3e+17, 500) slab_186.npz
+(1e+18, 500) slab_187.npz
+(3e+18, 500) slab_188.npz
+(1e+19, 500) slab_189.npz
+(1e+10, 100) slab_19.npz
+(1e+10, 550) slab_190.npz
+(3e+10, 550) slab_191.npz
+(1e+11, 550) slab_192.npz
+(3e+11, 550) slab_193.npz
+(1e+12, 550) slab_194.npz
+(3e+12, 550) slab_195.npz
+(1e+13, 550) slab_196.npz
+(3e+13, 550) slab_197.npz
+(1e+14, 550) slab_198.npz
+(3e+14, 550) slab_199.npz
+(1e+11, 50) slab_2.npz
+(3e+10, 100) slab_20.npz
+(1e+15, 550) slab_200.npz
+(3e+15, 550) slab_201.npz
+(1e+16, 550) slab_202.npz
+(3e+16, 550) slab_203.npz
+(1e+17, 550) slab_204.npz
+(3e+17, 550) slab_205.npz
+(1e+18, 550) slab_206.npz
+(3e+18, 550) slab_207.npz
+(1e+19, 550) slab_208.npz
+(1e+10, 600) slab_209.npz
+(1e+11, 100) slab_21.npz
+(3e+10, 600) slab_210.npz
+(1e+11, 600) slab_211.npz
+(3e+11, 600) slab_212.npz
+(1e+12, 600) slab_213.npz
+(3e+12, 600) slab_214.npz
+(1e+13, 600) slab_215.npz
+(3e+13, 600) slab_216.npz
+(1e+14, 600) slab_217.npz
+(3e+14, 600) slab_218.npz
+(1e+15, 600) slab_219.npz
+(3e+11, 100) slab_22.npz
+(3e+15, 600) slab_220.npz
+(1e+16, 600) slab_221.npz
+(3e+16, 600) slab_222.npz
+(1e+17, 600) slab_223.npz
+(3e+17, 600) slab_224.npz
+(1e+18, 600) slab_225.npz
+(3e+18, 600) slab_226.npz
+(1e+19, 600) slab_227.npz
+(1e+10, 650) slab_228.npz
+(3e+10, 650) slab_229.npz
+(1e+12, 100) slab_23.npz
+(1e+11, 650) slab_230.npz
+(3e+11, 650) slab_231.npz
+(1e+12, 650) slab_232.npz
+(3e+12, 650) slab_233.npz
+(1e+13, 650) slab_234.npz
+(3e+13, 650) slab_235.npz
+(1e+14, 650) slab_236.npz
+(3e+14, 650) slab_237.npz
+(1e+15, 650) slab_238.npz
+(3e+15, 650) slab_239.npz
+(3e+12, 100) slab_24.npz
+(1e+16, 650) slab_240.npz
+(3e+16, 650) slab_241.npz
+(1e+17, 650) slab_242.npz
+(3e+17, 650) slab_243.npz
+(1e+18, 650) slab_244.npz
+(3e+18, 650) slab_245.npz
+(1e+19, 650) slab_246.npz
+(1e+10, 700) slab_247.npz
+(3e+10, 700) slab_248.npz
+(1e+11, 700) slab_249.npz
+(1e+13, 100) slab_25.npz
+(3e+11, 700) slab_250.npz
+(1e+12, 700) slab_251.npz
+(3e+12, 700) slab_252.npz
+(1e+13, 700) slab_253.npz
+(3e+13, 700) slab_254.npz
+(1e+14, 700) slab_255.npz
+(3e+14, 700) slab_256.npz
+(1e+15, 700) slab_257.npz
+(3e+15, 700) slab_258.npz
+(1e+16, 700) slab_259.npz
+(3e+13, 100) slab_26.npz
+(3e+16, 700) slab_260.npz
+(1e+17, 700) slab_261.npz
+(3e+17, 700) slab_262.npz
+(1e+18, 700) slab_263.npz
+(3e+18, 700) slab_264.npz
+(1e+19, 700) slab_265.npz
+(1e+10, 750) slab_266.npz
+(3e+10, 750) slab_267.npz
+(1e+11, 750) slab_268.npz
+(3e+11, 750) slab_269.npz
+(1e+14, 100) slab_27.npz
+(1e+12, 750) slab_270.npz
+(3e+12, 750) slab_271.npz
+(1e+13, 750) slab_272.npz
+(3e+13, 750) slab_273.npz
+(1e+14, 750) slab_274.npz
+(3e+14, 750) slab_275.npz
+(1e+15, 750) slab_276.npz
+(3e+15, 750) slab_277.npz
+(1e+16, 750) slab_278.npz
+(3e+16, 750) slab_279.npz
+(3e+14, 100) slab_28.npz
+(1e+17, 750) slab_280.npz
+(3e+17, 750) slab_281.npz
+(1e+18, 750) slab_282.npz
+(3e+18, 750) slab_283.npz
+(1e+19, 750) slab_284.npz
+(1e+10, 800) slab_285.npz
+(3e+10, 800) slab_286.npz
+(1e+11, 800) slab_287.npz
+(3e+11, 800) slab_288.npz
+(1e+12, 800) slab_289.npz
+(1e+15, 100) slab_29.npz
+(3e+12, 800) slab_290.npz
+(1e+13, 800) slab_291.npz
+(3e+13, 800) slab_292.npz
+(1e+14, 800) slab_293.npz
+(3e+14, 800) slab_294.npz
+(1e+15, 800) slab_295.npz
+(3e+15, 800) slab_296.npz
+(1e+16, 800) slab_297.npz
+(3e+16, 800) slab_298.npz
+(1e+17, 800) slab_299.npz
+(3e+11, 50) slab_3.npz
+(3e+15, 100) slab_30.npz
+(3e+17, 800) slab_300.npz
+(1e+18, 800) slab_301.npz
+(3e+18, 800) slab_302.npz
+(1e+19, 800) slab_303.npz
+(1e+10, 850) slab_304.npz
+(3e+10, 850) slab_305.npz
+(1e+11, 850) slab_306.npz
+(3e+11, 850) slab_307.npz
+(1e+12, 850) slab_308.npz
+(3e+12, 850) slab_309.npz
+(1e+16, 100) slab_31.npz
+(1e+13, 850) slab_310.npz
+(3e+13, 850) slab_311.npz
+(1e+14, 850) slab_312.npz
+(3e+14, 850) slab_313.npz
+(1e+15, 850) slab_314.npz
+(3e+15, 850) slab_315.npz
+(1e+16, 850) slab_316.npz
+(3e+16, 850) slab_317.npz
+(1e+17, 850) slab_318.npz
+(3e+17, 850) slab_319.npz
+(3e+16, 100) slab_32.npz
+(1e+18, 850) slab_320.npz
+(3e+18, 850) slab_321.npz
+(1e+19, 850) slab_322.npz
+(1e+10, 900) slab_323.npz
+(3e+10, 900) slab_324.npz
+(1e+11, 900) slab_325.npz
+(3e+11, 900) slab_326.npz
+(1e+12, 900) slab_327.npz
+(3e+12, 900) slab_328.npz
+(1e+13, 900) slab_329.npz
+(1e+17, 100) slab_33.npz
+(3e+13, 900) slab_330.npz
+(1e+14, 900) slab_331.npz
+(3e+14, 900) slab_332.npz
+(1e+15, 900) slab_333.npz
+(3e+15, 900) slab_334.npz
+(1e+16, 900) slab_335.npz
+(3e+16, 900) slab_336.npz
+(1e+17, 900) slab_337.npz
+(3e+17, 900) slab_338.npz
+(1e+18, 900) slab_339.npz
+(3e+17, 100) slab_34.npz
+(3e+18, 900) slab_340.npz
+(1e+19, 900) slab_341.npz
+(1e+10, 950) slab_342.npz
+(3e+10, 950) slab_343.npz
+(1e+11, 950) slab_344.npz
+(3e+11, 950) slab_345.npz
+(1e+12, 950) slab_346.npz
+(3e+12, 950) slab_347.npz
+(1e+13, 950) slab_348.npz
+(3e+13, 950) slab_349.npz
+(1e+18, 100) slab_35.npz
+(1e+14, 950) slab_350.npz
+(3e+14, 950) slab_351.npz
+(1e+15, 950) slab_352.npz
+(3e+15, 950) slab_353.npz
+(1e+16, 950) slab_354.npz
+(3e+16, 950) slab_355.npz
+(1e+17, 950) slab_356.npz
+(3e+17, 950) slab_357.npz
+(1e+18, 950) slab_358.npz
+(3e+18, 950) slab_359.npz
+(3e+18, 100) slab_36.npz
+(1e+19, 950) slab_360.npz
+(1e+10, 1000) slab_361.npz
+(3e+10, 1000) slab_362.npz
+(1e+11, 1000) slab_363.npz
+(3e+11, 1000) slab_364.npz
+(1e+12, 1000) slab_365.npz
+(3e+12, 1000) slab_366.npz
+(1e+13, 1000) slab_367.npz
+(3e+13, 1000) slab_368.npz
+(1e+14, 1000) slab_369.npz
+(1e+19, 100) slab_37.npz
+(3e+14, 1000) slab_370.npz
+(1e+15, 1000) slab_371.npz
+(3e+15, 1000) slab_372.npz
+(1e+16, 1000) slab_373.npz
+(3e+16, 1000) slab_374.npz
+(1e+17, 1000) slab_375.npz
+(3e+17, 1000) slab_376.npz
+(1e+18, 1000) slab_377.npz
+(3e+18, 1000) slab_378.npz
+(1e+19, 1000) slab_379.npz
+(1e+10, 150) slab_38.npz
+(1e+10, 1050) slab_380.npz
+(3e+10, 1050) slab_381.npz
+(1e+11, 1050) slab_382.npz
+(3e+11, 1050) slab_383.npz
+(1e+12, 1050) slab_384.npz
+(3e+12, 1050) slab_385.npz
+(1e+13, 1050) slab_386.npz
+(3e+13, 1050) slab_387.npz
+(1e+14, 1050) slab_388.npz
+(3e+14, 1050) slab_389.npz
+(3e+10, 150) slab_39.npz
+(1e+15, 1050) slab_390.npz
+(3e+15, 1050) slab_391.npz
+(1e+16, 1050) slab_392.npz
+(3e+16, 1050) slab_393.npz
+(1e+17, 1050) slab_394.npz
+(3e+17, 1050) slab_395.npz
+(1e+18, 1050) slab_396.npz
+(3e+18, 1050) slab_397.npz
+(1e+19, 1050) slab_398.npz
+(1e+10, 1100) slab_399.npz
+(1e+12, 50) slab_4.npz
+(1e+11, 150) slab_40.npz
+(3e+10, 1100) slab_400.npz
+(1e+11, 1100) slab_401.npz
+(3e+11, 1100) slab_402.npz
+(1e+12, 1100) slab_403.npz
+(3e+12, 1100) slab_404.npz
+(1e+13, 1100) slab_405.npz
+(3e+13, 1100) slab_406.npz
+(1e+14, 1100) slab_407.npz
+(3e+14, 1100) slab_408.npz
+(1e+15, 1100) slab_409.npz
+(3e+11, 150) slab_41.npz
+(3e+15, 1100) slab_410.npz
+(1e+16, 1100) slab_411.npz
+(3e+16, 1100) slab_412.npz
+(1e+17, 1100) slab_413.npz
+(3e+17, 1100) slab_414.npz
+(1e+18, 1100) slab_415.npz
+(3e+18, 1100) slab_416.npz
+(1e+19, 1100) slab_417.npz
+(1e+12, 150) slab_42.npz
+(3e+12, 150) slab_43.npz
+(1e+13, 150) slab_44.npz
+(3e+13, 150) slab_45.npz
+(1e+14, 150) slab_46.npz
+(3e+14, 150) slab_47.npz
+(1e+15, 150) slab_48.npz
+(3e+15, 150) slab_49.npz
+(3e+12, 50) slab_5.npz
+(1e+16, 150) slab_50.npz
+(3e+16, 150) slab_51.npz
+(1e+17, 150) slab_52.npz
+(3e+17, 150) slab_53.npz
+(1e+18, 150) slab_54.npz
+(3e+18, 150) slab_55.npz
+(1e+19, 150) slab_56.npz
+(1e+10, 200) slab_57.npz
+(3e+10, 200) slab_58.npz
+(1e+11, 200) slab_59.npz
+(1e+13, 50) slab_6.npz
+(3e+11, 200) slab_60.npz
+(1e+12, 200) slab_61.npz
+(3e+12, 200) slab_62.npz
+(1e+13, 200) slab_63.npz
+(3e+13, 200) slab_64.npz
+(1e+14, 200) slab_65.npz
+(3e+14, 200) slab_66.npz
+(1e+15, 200) slab_67.npz
+(3e+15, 200) slab_68.npz
+(1e+16, 200) slab_69.npz
+(3e+13, 50) slab_7.npz
+(3e+16, 200) slab_70.npz
+(1e+17, 200) slab_71.npz
+(3e+17, 200) slab_72.npz
+(1e+18, 200) slab_73.npz
+(3e+18, 200) slab_74.npz
+(1e+19, 200) slab_75.npz
+(1e+10, 250) slab_76.npz
+(3e+10, 250) slab_77.npz
+(1e+11, 250) slab_78.npz
+(3e+11, 250) slab_79.npz
+(1e+14, 50) slab_8.npz
+(1e+12, 250) slab_80.npz
+(3e+12, 250) slab_81.npz
+(1e+13, 250) slab_82.npz
+(3e+13, 250) slab_83.npz
+(1e+14, 250) slab_84.npz
+(3e+14, 250) slab_85.npz
+(1e+15, 250) slab_86.npz
+(3e+15, 250) slab_87.npz
+(1e+16, 250) slab_88.npz
+(3e+16, 250) slab_89.npz
+(3e+14, 50) slab_9.npz
+(1e+17, 250) slab_90.npz
+(3e+17, 250) slab_91.npz
+(1e+18, 250) slab_92.npz
+(3e+18, 250) slab_93.npz
+(1e+19, 250) slab_94.npz
+(1e+10, 300) slab_95.npz
+(3e+10, 300) slab_96.npz
+(1e+11, 300) slab_97.npz
+(3e+11, 300) slab_98.npz
+(1e+12, 300) slab_99.npz
+
+###############################################################################
+Hábrók Cluster
+Job 25878638 for user s4950836
+Finished at: Thu Dec 11 12:41:19 CET 2025
+
+Job details:
+============
+
+Job ID                         : 25878638
+Name                           : findFiles
+User                           : s4950836
+Partition                      : regularshort
+Nodes                          : omni44
+Number of Nodes                : 1
+Cores                          : 1
+Number of Tasks                : 1
+State                          : COMPLETED  
+Submit                         : 2025-12-11T12:41:02
+Start                          : 2025-12-11T12:41:03
+End                            : 2025-12-11T12:41:15
+Reserved walltime              : 01:00:00
+Used walltime                  : 00:00:12
+Used CPU time                  : 00:00:07 (Efficiency: 56.87%)
+% User (Computation)           : 60.40%
+% System (I/O)                 : 39.58%
+Total memory reserved          : 1G
+Maximum memory used            : 1013.29M
+
+Acknowledgements:
+=================
+
+Please see this page for information about acknowledging Hábrók in your publications:
+
+https://wiki.hpc.rug.nl/habrok/introduction/scientific_output
+
+################################################################################
